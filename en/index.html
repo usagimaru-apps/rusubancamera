@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet Sitter Cam - Record your pet at home only when there’s motion.</title>
+<meta name="description" content="Pet monitor and home security camera. Records only on motion. No internet.">
+<link rel="canonical" href="https://usagimaru-apps.github.io/rusubancamera/en/">
+<link rel="alternate" hreflang="ja" href="https://usagimaru-apps.github.io/rusubancamera/"><link rel="alternate" hreflang="en" href="https://usagimaru-apps.github.io/rusubancamera/en/"><link rel="alternate" hreflang="zh-Hant" href="https://usagimaru-apps.github.io/rusubancamera/zh-tw/"><link rel="alternate" hreflang="zh-Hans" href="https://usagimaru-apps.github.io/rusubancamera/zh-cn/"><link rel="alternate" hreflang="ko" href="https://usagimaru-apps.github.io/rusubancamera/ko/"><link rel="alternate" hreflang="es" href="https://usagimaru-apps.github.io/rusubancamera/es/"><link rel="alternate" hreflang="pt-BR" href="https://usagimaru-apps.github.io/rusubancamera/pt-br/"><link rel="alternate" hreflang="fr" href="https://usagimaru-apps.github.io/rusubancamera/fr/"><link rel="alternate" hreflang="de" href="https://usagimaru-apps.github.io/rusubancamera/de/"><link rel="alternate" hreflang="x-default" href="https://usagimaru-apps.github.io/rusubancamera/en/">
+<link rel="icon" href="../icon.png">
+<meta name="theme-color" content="#23413f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pet Sitter Cam">
+<meta property="og:description" content="Pet monitor and home security camera. Records only on motion. No internet.">
+<meta property="og:url" content="https://usagimaru-apps.github.io/rusubancamera/en/">
+<meta property="og:image" content="https://usagimaru-apps.github.io/rusubancamera/img/en/og.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pet Sitter Cam", "operatingSystem": "Android 8.0+", "applicationCategory": "LifestyleApplication", "url": "https://usagimaru-apps.github.io/rusubancamera/en/", "installUrl": "https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera", "image": "https://usagimaru-apps.github.io/rusubancamera/icon.png", "author": {"@type": "Organization", "name": "usagimaru"}, "offers": {"@type": "Offer", "price": "980", "priceCurrency": "JPY"}}</script>
+<style>
+:root{color-scheme:light;--paper:#f2efe5;--ink:#12241f;--pine:#0f221d;--wall:#23413f;--mint:#a6edd4;--deep:#10372e}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;overflow-x:clip}
+:lang(ja){font-family:"Hiragino Sans","Noto Sans JP","BIZ UDPGothic",Meiryo,sans-serif}
+p,li{text-wrap:pretty;word-break:auto-phrase}
+:lang(zh-Hant){font-family:system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+:lang(zh-Hans){font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+:lang(ko){font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+:lang(ko) :is(h1,h2,h3,p,li){word-break:keep-all}
+h1{font-size:clamp(32px,4.4vw,54px);line-height:1.18}
+h2{font-size:clamp(26px,3vw,38px)}
+h3{font-size:21px}
+ul{padding:0;list-style:none}
+:focus-visible{outline:3px solid #f0a35e;outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:0 auto}
+#switch{background:var(--mint);color:var(--deep);text-align:center}
+#switch a{display:block;padding:12px 18px;font-weight:700}
+.hero{position:relative;background:var(--wall);color:#fff;isolation:isolate}
+.hero .photo{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:100% 62%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1d3836e6 0,#1d3836b8 38%,#1d383600 62%)}
+.hero .in{display:flex;flex-direction:column;min-height:min(47vw,680px);max-width:calc(1180px + 2*max(5vw,18px));padding:0 max(5vw,18px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;line-height:1.3}
+.brand img{width:44px;height:44px;border-radius:11px}
+.top details{position:relative;font-size:16px}
+.top summary{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #ffffff8c;border-radius:22px;background:#1d3836cc;cursor:pointer;list-style:none;white-space:nowrap}
+.top summary::-webkit-details-marker{display:none}
+.top summary::after{content:"";width:7px;height:7px;margin:-4px 0 0 10px;border:solid;border-width:0 2px 2px 0;rotate:45deg}
+.top details ul{position:absolute;right:0;top:52px;z-index:2;width:190px;padding:8px;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 12px 32px #0006}
+.top li a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:9px;text-decoration:none}
+.top li a:hover,.top li a[aria-current]{background:#dff7ee}
+.lead{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;width:min(47%,560px);padding:20px 0 64px}
+.lead p{text-shadow:0 1px 8px #1d383699}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:10px 28px;border-radius:28px;background:var(--mint);color:var(--deep);font-weight:700;font-size:18px;line-height:1.3;text-decoration:none}
+.go:hover{background:#c4f6e4}
+.facts{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.flip .text{order:2}
+.text{display:grid;gap:18px}
+.text li{padding:11px 0;border-top:1px solid #12241f2e;line-height:1.6}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.shots a{display:block}
+.shots img{border-radius:18px;box-shadow:0 0 0 1px #12241f1f}
+.dark{background:var(--pine);color:#eef6f1}
+.dark h2{color:var(--mint)}
+.dark .text h3{margin-top:14px;padding-top:26px;border-top:1px solid #ffffff33}
+.dark .shots img{box-shadow:0 0 0 1px #ffffff2e}
+.mint{background:var(--mint)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.cols .text+.text{margin-top:36px}
+.care{padding:clamp(22px,3vw,36px);border-radius:22px;background:#fff}
+.end{text-align:center}
+.end .in{display:grid;justify-items:center;gap:20px}
+.end .icon{width:104px;height:104px;border-radius:25px}
+.end .facts{justify-content:center}
+.small{max-width:44em;font-size:15px;line-height:1.7;color:#c4d3cb}
+footer{padding:32px max(5vw,18px) 48px;background:var(--pine);color:#dbe7e0;font-size:16px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 28px;padding-top:28px;border-top:1px solid #ffffff33}
+footer a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:1180px){
+.hero .in{min-height:0}
+.hero .photo{position:static;height:auto;aspect-ratio:2/1}
+.hero::before{display:none}
+.lead{width:auto;max-width:680px;padding:14px 0 36px}
+.lead p{text-shadow:none}
+}
+@media(max-width:820px){
+.hero .photo{aspect-ratio:5/4;object-position:86% 100%}
+.row,.cols{grid-template-columns:minmax(0,1fr)}
+.flip .text{order:0}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*max(5vw,18px));padding:2px max(5vw,18px) 10px}
+.shots a{flex:0 0 min(66vw,280px);scroll-snap-align:center}
+}
+</style>
+</head>
+<body>
+<p id="switch" hidden><a href="../"></a></p>
+<header class="hero">
+<div class="in">
+<div class="top"><p class="brand"><img src="../icon.png" width="44" height="44" alt="">Pet Sitter Cam</p>
+<nav aria-label="Language"><details><summary>English</summary><ul><li><a href="../" lang="ja" hreflang="ja">日本語</a></li><li><a href="../en/" lang="en" hreflang="en" aria-current=page>English</a></li><li><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li></ul></details></nav></div>
+<div class="lead"><h1>Record your pet at home only when there’s motion.</h1><p>A camera app for watching your pet while you’re out, or as a security camera for your empty home.</p><p>Place an Android phone, tap “Start watching”, and it records only when something moves, stopping a few seconds after the movement ends. When you get home, look back over the day in time order.</p><a class="go" href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=en">View on Google Play</a><p class="facts"><span>One-time purchase</span><span>Android 8.0 or later</span></p></div>
+</div>
+<img class="photo" src="../img/hero.webp" width="1774" height="887" alt="">
+</header>
+<main>
+<section class="band dark"><div class="in row"><div class="text"><h2>No internet permission at all</h2><p>This app does not have the internet permission. It’s not that it “doesn’t send” — it can’t. Video and audio never leave the phone, and no account is needed.</p>
+<h3>One-time purchase, no subscription, no ads</h3></div><div class="shots"><a href="../img/en/08-device-only.webp"><img src="../img/en/08-device-only.webp" width="600" height="1067" loading="lazy" alt="Recordings stay on your phone. No internet. One-time purchase, no subscription."></a><a href="../img/en/01-start.webp"><img src="../img/en/01-start.webp" width="600" height="1067" loading="lazy" alt="Record your pet at home only when there’s motion. Set it down where you want to watch."></a></div></div></section>
+<section class="band "><div class="in row flip"><div class="text"><h2>Made for pets</h2><ul><li>Starts recording when part of the picture moves, and stops 5–60 seconds (your choice) after it ends</li><li>Changes in room brightness (lights, sunlight) don’t count as movement</li><li>Trace over curtains, a TV or windows to ignore them</li><li>Five sensitivity levels</li><li>While watching, the screen shows what the camera sees, so you can check the framing</li><li>Switch between the back and front cameras, zoom, and choose 4:3 or 16:9</li></ul></div><div class="shots"><a href="../img/en/03-record.webp"><img src="../img/en/03-record.webp" width="600" height="1067" loading="lazy" alt="Only records on motion. Keeps watching with the screen off."></a><a href="../img/en/06-exclude.webp"><img src="../img/en/06-exclude.webp" width="600" height="1067" loading="lazy" alt="Trace over curtains or the TV to ignore them. Motion in red areas won’t start recording. Choose from five sensitivity levels."></a></div></div></section>
+<section class="band mint"><div class="in row"><div class="text"><h2>Also works as a home security camera</h2><ul><li>Records only when something moves in your empty room or entrance</li><li>Recordings stay on the phone and are never uploaded to the cloud</li><li>No live view or alerts while you’re out — check the recordings when you get home</li><li>If people may appear in the picture, let them know</li></ul></div><div class="shots"><a href="../img/en/02-guard.webp"><img src="../img/en/02-guard.webp" width="600" height="1067" loading="lazy" alt="Turn your phone into a security camera. Records only on motion. Videos stay on your phone."></a><a href="../img/en/05-security.webp"><img src="../img/en/05-security.webp" width="600" height="1067" loading="lazy" alt="A security camera for your front door. Records motion so you can review it when you get home."></a></div></div></section>
+<section class="band "><div class="in row flip"><div class="text"><h2>Look back when you get home</h2><ul><li>Hourly bars show how much was recorded each day</li><li>Newest videos first, with thumbnails</li><li>Seek bar and 5-second skip buttons in the player</li><li>Select several videos to save to the gallery or delete at once</li><li>“Protect” videos you want to keep; save to the gallery (Android 10+) or share</li></ul></div><div class="shots"><a href="../img/en/04-history.webp"><img src="../img/en/04-history.webp" width="600" height="1067" loading="lazy" alt="See what they did while you were out. Clips are organized by date and time."></a><a href="../img/en/07-camera.webp"><img src="../img/en/07-camera.webp" width="600" height="1067" loading="lazy" alt="Find the moment. Zoom in for a closer look. Skip 5 seconds either way. Pinch to zoom up to 5×."></a></div></div></section>
+<section class="band" style="padding-top:0"><div class="in cols"><div><div class="text"><h2>Built for long sessions</h2><ul><li>Keeps watching with the screen off</li><li>Clears the oldest unprotected videos when storage gets close to the limit</li><li>Reopens the camera automatically if it stops; checks less often if the phone gets hot</li></ul></div></div>
+<div class="care"><div class="text"><h2>Please note</h2><ul><li>No live viewing or alerts from outside (the app doesn’t use the internet)</li><li>Recording starts after movement is detected, so the very first moment (about 1 second) may be missed</li><li>Keep the phone on a charger for long sessions</li><li>If you uninstall the app, everything except recordings saved to the gallery will be lost</li><li>Some makers’ own power saving may stop the app</li></ul></div></div></div></section>
+<section class="band dark end"><div class="in"><img class="icon" src="../icon.png" width="104" height="104" loading="lazy" alt="">
+<h2>Pet Sitter Cam</h2><a class="go" href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=en">View on Google Play</a><p class="facts"><span>One-time purchase</span><span>Android 8.0 or later</span></p><p class="small">Not sold in the EEA, the UK, mainland China and some other countries. Google Play shows the price and availability for your country.</p><p class="small">Screens and photos are illustrations. Some photos were generated with AI.</p></div></section>
+</main>
+<footer><div class="in"><a href="../privacy.html" hreflang="ja">Privacy policy (in Japanese)</a>
+<a href="mailto:usagimaru2411@gmail.com">Contact: usagimaru2411@gmail.com</a><a href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=en">Google Play</a></div></footer>
+<script>
+{const L={"ja":["","このページを日本語で見る"],"en":["en/","View this page in English"],"zh-Hant":["zh-tw/","以繁體中文瀏覽此頁"],"zh-Hans":["zh-cn/","用简体中文浏览本页"],"ko":["ko/","이 페이지를 한국어로 보기"],"es":["es/","Ver esta página en español"],"pt-BR":["pt-br/","Ver esta página em português"],"fr":["fr/","Afficher cette page en français"],"de":["de/","Diese Seite auf Deutsch ansehen"]},here=document.documentElement.lang,root="../";
+const pick=t=>{t=t.toLowerCase();if(t.startsWith("zh"))return /hant|tw|hk|mo/.test(t)?"zh-Hant":"zh-Hans";
+const b=t.split("-")[0];return b==="pt"?"pt-BR":L[b]?b:null};
+let to=null;for(const t of navigator.languages||[navigator.language||""]){to=pick(t);if(to)break}
+if(to&&to!==here){const p=document.getElementById("switch"),a=p.querySelector("a");
+a.href=root+L[to][0];a.lang=a.hreflang=to;a.textContent=L[to][1];p.hidden=false}}
+</script>
+</body>
+</html>

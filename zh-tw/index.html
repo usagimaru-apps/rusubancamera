@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看家相機 - 寵物獨自在家，有動靜才錄影。</title>
+<meta name="description" content="寵物看家、居家防盜監視攝影機。只在有動靜時錄影。沒有網路權限、一次買斷、無月費。">
+<link rel="canonical" href="https://usagimaru-apps.github.io/rusubancamera/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://usagimaru-apps.github.io/rusubancamera/"><link rel="alternate" hreflang="en" href="https://usagimaru-apps.github.io/rusubancamera/en/"><link rel="alternate" hreflang="zh-Hant" href="https://usagimaru-apps.github.io/rusubancamera/zh-tw/"><link rel="alternate" hreflang="zh-Hans" href="https://usagimaru-apps.github.io/rusubancamera/zh-cn/"><link rel="alternate" hreflang="ko" href="https://usagimaru-apps.github.io/rusubancamera/ko/"><link rel="alternate" hreflang="es" href="https://usagimaru-apps.github.io/rusubancamera/es/"><link rel="alternate" hreflang="pt-BR" href="https://usagimaru-apps.github.io/rusubancamera/pt-br/"><link rel="alternate" hreflang="fr" href="https://usagimaru-apps.github.io/rusubancamera/fr/"><link rel="alternate" hreflang="de" href="https://usagimaru-apps.github.io/rusubancamera/de/"><link rel="alternate" hreflang="x-default" href="https://usagimaru-apps.github.io/rusubancamera/en/">
+<link rel="icon" href="../icon.png">
+<meta name="theme-color" content="#23413f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="看家相機">
+<meta property="og:description" content="寵物看家、居家防盜監視攝影機。只在有動靜時錄影。沒有網路權限、一次買斷、無月費。">
+<meta property="og:url" content="https://usagimaru-apps.github.io/rusubancamera/zh-tw/">
+<meta property="og:image" content="https://usagimaru-apps.github.io/rusubancamera/img/zh-hant/og.jpg">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "看家相機", "operatingSystem": "Android 8.0+", "applicationCategory": "LifestyleApplication", "url": "https://usagimaru-apps.github.io/rusubancamera/zh-tw/", "installUrl": "https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera", "image": "https://usagimaru-apps.github.io/rusubancamera/icon.png", "author": {"@type": "Organization", "name": "usagimaru"}, "offers": {"@type": "Offer", "price": "980", "priceCurrency": "JPY"}}</script>
+<style>
+:root{color-scheme:light;--paper:#f2efe5;--ink:#12241f;--pine:#0f221d;--wall:#23413f;--mint:#a6edd4;--deep:#10372e}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;overflow-x:clip}
+:lang(ja){font-family:"Hiragino Sans","Noto Sans JP","BIZ UDPGothic",Meiryo,sans-serif}
+p,li{text-wrap:pretty;word-break:auto-phrase}
+:lang(zh-Hant){font-family:system-ui,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+:lang(zh-Hans){font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+:lang(ko){font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+:lang(ko) :is(h1,h2,h3,p,li){word-break:keep-all}
+h1{font-size:clamp(32px,4.4vw,54px);line-height:1.18}
+h2{font-size:clamp(26px,3vw,38px)}
+h3{font-size:21px}
+ul{padding:0;list-style:none}
+:focus-visible{outline:3px solid #f0a35e;outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:0 auto}
+#switch{background:var(--mint);color:var(--deep);text-align:center}
+#switch a{display:block;padding:12px 18px;font-weight:700}
+.hero{position:relative;background:var(--wall);color:#fff;isolation:isolate}
+.hero .photo{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:100% 62%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1d3836e6 0,#1d3836b8 38%,#1d383600 62%)}
+.hero .in{display:flex;flex-direction:column;min-height:min(47vw,680px);max-width:calc(1180px + 2*max(5vw,18px));padding:0 max(5vw,18px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;line-height:1.3}
+.brand img{width:44px;height:44px;border-radius:11px}
+.top details{position:relative;font-size:16px}
+.top summary{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #ffffff8c;border-radius:22px;background:#1d3836cc;cursor:pointer;list-style:none;white-space:nowrap}
+.top summary::-webkit-details-marker{display:none}
+.top summary::after{content:"";width:7px;height:7px;margin:-4px 0 0 10px;border:solid;border-width:0 2px 2px 0;rotate:45deg}
+.top details ul{position:absolute;right:0;top:52px;z-index:2;width:190px;padding:8px;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 12px 32px #0006}
+.top li a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:9px;text-decoration:none}
+.top li a:hover,.top li a[aria-current]{background:#dff7ee}
+.lead{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;width:min(47%,560px);padding:20px 0 64px}
+.lead p{text-shadow:0 1px 8px #1d383699}
+.go{display:inline-flex;align-items:center;min-height:56px;padding:10px 28px;border-radius:28px;background:var(--mint);color:var(--deep);font-weight:700;font-size:18px;line-height:1.3;text-decoration:none}
+.go:hover{background:#c4f6e4}
+.facts{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.flip .text{order:2}
+.text{display:grid;gap:18px}
+.text li{padding:11px 0;border-top:1px solid #12241f2e;line-height:1.6}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.shots a{display:block}
+.shots img{border-radius:18px;box-shadow:0 0 0 1px #12241f1f}
+.dark{background:var(--pine);color:#eef6f1}
+.dark h2{color:var(--mint)}
+.dark .text h3{margin-top:14px;padding-top:26px;border-top:1px solid #ffffff33}
+.dark .shots img{box-shadow:0 0 0 1px #ffffff2e}
+.mint{background:var(--mint)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.cols .text+.text{margin-top:36px}
+.care{padding:clamp(22px,3vw,36px);border-radius:22px;background:#fff}
+.end{text-align:center}
+.end .in{display:grid;justify-items:center;gap:20px}
+.end .icon{width:104px;height:104px;border-radius:25px}
+.end .facts{justify-content:center}
+.small{max-width:44em;font-size:15px;line-height:1.7;color:#c4d3cb}
+footer{padding:32px max(5vw,18px) 48px;background:var(--pine);color:#dbe7e0;font-size:16px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 28px;padding-top:28px;border-top:1px solid #ffffff33}
+footer a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:1180px){
+.hero .in{min-height:0}
+.hero .photo{position:static;height:auto;aspect-ratio:2/1}
+.hero::before{display:none}
+.lead{width:auto;max-width:680px;padding:14px 0 36px}
+.lead p{text-shadow:none}
+}
+@media(max-width:820px){
+.hero .photo{aspect-ratio:5/4;object-position:86% 100%}
+.row,.cols{grid-template-columns:minmax(0,1fr)}
+.flip .text{order:0}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*max(5vw,18px));padding:2px max(5vw,18px) 10px}
+.shots a{flex:0 0 min(66vw,280px);scroll-snap-align:center}
+}
+</style>
+</head>
+<body>
+<p id="switch" hidden><a href="../"></a></p>
+<header class="hero">
+<div class="in">
+<div class="top"><p class="brand"><img src="../icon.png" width="44" height="44" alt="">看家相機</p>
+<nav aria-label="語言"><details><summary>繁體中文</summary><ul><li><a href="../" lang="ja" hreflang="ja">日本語</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li><li><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current=page>繁體中文</a></li><li><a href="../zh-cn/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li></ul></details></nav></div>
+<div class="lead"><h1>寵物獨自在家，<br>有動靜才錄影。</h1><p>可以當作記錄寵物看家情況的攝影機，也能當作外出時房間的防盜監視攝影機。</p><p>把 Android 手機擺好後按下「開始看家」即可。只在寵物動的時候錄影，靜止一段時間後自動停止。回家後可以依時間順序回顧當天發生的事。</p><a class="go" href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=zh-TW">在 Google Play 查看</a><p class="facts"><span>一次買斷</span><span>Android 8.0 以上</span></p></div>
+</div>
+<img class="photo" src="../img/hero.webp" width="1774" height="887" alt="">
+</header>
+<main>
+<section class="band dark"><div class="in row"><div class="text"><h2>根本沒有網路權限</h2><p>本應用程式沒有網路權限，不是「不傳送」，而是「無法傳送」。影像與聲音都不會離開手機，也不需要註冊帳號。</p>
+<h3>一次買斷・無月費・無廣告</h3></div><div class="shots"><a href="../img/zh-hant/08-device-only.webp"><img src="../img/zh-hant/08-device-only.webp" width="600" height="1067" loading="lazy" alt="錄影只留在這支手機裡。 不連網。一次買斷，無月費。"></a><a href="../img/zh-hant/01-start.webp"><img src="../img/zh-hant/01-start.webp" width="600" height="1067" loading="lazy" alt="寵物獨自在家，有動靜才錄影。 放在能拍到想看護的位置即可。"></a></div></div></section>
+<section class="band "><div class="in row flip"><div class="text"><h2>為寵物設計的錄影</h2><ul><li>只看畫面中動的部分開始錄影，靜止 5〜60 秒（可選）後停止</li><li>房間整體的亮度變化（開燈、日照）不算動靜</li><li>窗簾、電視、窗戶等可以用手指塗抹設為「不偵測的範圍」</li><li>靈敏度可選 5 段</li><li>看家中畫面會顯示目前拍到的範圍，方便確認擺放位置</li><li>可切換後鏡頭與前鏡頭、縮放，錄影比例可選 4:3 或 16:9</li></ul></div><div class="shots"><a href="../img/zh-hant/03-record.webp"><img src="../img/zh-hant/03-record.webp" width="600" height="1067" loading="lazy" alt="有動靜時，才開始錄影。 關閉螢幕後仍可繼續看家。"></a><a href="../img/zh-hant/06-exclude.webp"><img src="../img/zh-hant/06-exclude.webp" width="600" height="1067" loading="lazy" alt="用手指塗抹，忽略窗簾和電視的動靜。 紅色範圍內的動靜不會觸發錄影。靈敏度可選 5 段。"></a></div></div></section>
+<section class="band mint"><div class="in row"><div class="text"><h2>也能當防盜監視攝影機</h2><ul><li>外出時的房間或玄關，只在有動靜時錄影保存</li><li>錄影只存在手機裡，不會上傳到雲端</li><li>沒有在外觀看或通知的功能，回家後再看紀錄確認</li><li>在會拍到人的地方使用時，請告知被拍攝的人</li></ul></div><div class="shots"><a href="../img/zh-hant/02-guard.webp"><img src="../img/zh-hant/02-guard.webp" width="600" height="1067" loading="lazy" alt="放好手機，就能當防盜監視攝影機。 有動靜才錄影，影片只留在這支手機裡。"></a><a href="../img/zh-hant/05-security.webp"><img src="../img/zh-hant/05-security.webp" width="600" height="1067" loading="lazy" alt="外出時，也能用來監看家門口。 有動靜才錄影，回家後再查看。"></a></div></div></section>
+<section class="band "><div class="in row flip"><div class="text"><h2>回家後回顧</h2><ul><li>按日顯示每小時的錄影量</li><li>影片依新到舊排列，從縮圖播放</li><li>播放畫面有進度條與倒退／快轉 5 秒</li><li>可選取多部影片，一次存到相簿或刪除</li><li>想留下的影片可以「保護」，也能儲存到相簿（Android 10 以上）或分享</li></ul></div><div class="shots"><a href="../img/zh-hant/04-history.webp"><img src="../img/zh-hant/04-history.webp" width="600" height="1067" loading="lazy" alt="回家後，回顧寵物的動靜。 影片依日期與時間排列。"></a><a href="../img/zh-hant/07-camera.webp"><img src="../img/zh-hant/07-camera.webp" width="600" height="1067" loading="lazy" alt="快速找到想看的片段，還能放大看。 倒退或快轉 5 秒。雙指張開最多可放大 5 倍。"></a></div></div></section>
+<section class="band" style="padding-top:0"><div class="in cols"><div><div class="text"><h2>長時間看家的設計</h2><ul><li>關閉螢幕也會繼續看家</li><li>接近容量上限時，自動從未保護的舊影片開始整理</li><li>相機停止時自動重新開啟；手機變熱時減少檢查次數</li></ul></div></div>
+<div class="care"><div class="text"><h2>注意事項</h2><ul><li>沒有遠端即時觀看或通知功能（因為不連網）</li><li>偵測到動靜後才開始錄影，剛開始動的瞬間（約 1 秒）可能拍不到</li><li>長時間看家請接上充電器</li><li>移除應用程式後，除了已存到相簿的紀錄之外，全部都會消失</li><li>部分廠商的省電功能可能會中止看家</li></ul></div></div></div></section>
+<section class="band dark end"><div class="in"><img class="icon" src="../icon.png" width="104" height="104" loading="lazy" alt="">
+<h2>看家相機</h2><a class="go" href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=zh-TW">在 Google Play 查看</a><p class="facts"><span>一次買斷</span><span>Android 8.0 以上</span></p><p class="small">歐洲經濟區、英國、中國大陸等部分國家／地區未上架。價格與是否可購買，請以 Google Play 顯示為準。</p><p class="small">畫面與照片為示意圖，部分照片由 AI 生成。</p></div></section>
+</main>
+<footer><div class="in"><a href="../privacy.html" hreflang="ja">隱私權政策（日文）</a>
+<a href="mailto:usagimaru2411@gmail.com">聯絡我們：usagimaru2411@gmail.com</a><a href="https://play.google.com/store/apps/details?id=com.usagimaru.rusubancamera&amp;hl=zh-TW">Google Play</a></div></footer>
+<script>
+{const L={"ja":["","このページを日本語で見る"],"en":["en/","View this page in English"],"zh-Hant":["zh-tw/","以繁體中文瀏覽此頁"],"zh-Hans":["zh-cn/","用简体中文浏览本页"],"ko":["ko/","이 페이지를 한국어로 보기"],"es":["es/","Ver esta página en español"],"pt-BR":["pt-br/","Ver esta página em português"],"fr":["fr/","Afficher cette page en français"],"de":["de/","Diese Seite auf Deutsch ansehen"]},here=document.documentElement.lang,root="../";
+const pick=t=>{t=t.toLowerCase();if(t.startsWith("zh"))return /hant|tw|hk|mo/.test(t)?"zh-Hant":"zh-Hans";
+const b=t.split("-")[0];return b==="pt"?"pt-BR":L[b]?b:null};
+let to=null;for(const t of navigator.languages||[navigator.language||""]){to=pick(t);if(to)break}
+if(to&&to!==here){const p=document.getElementById("switch"),a=p.querySelector("a");
+a.href=root+L[to][0];a.lang=a.hreflang=to;a.textContent=L[to][1];p.hidden=false}}
+</script>
+</body>
+</html>
